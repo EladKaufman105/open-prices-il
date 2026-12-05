@@ -1,32 +1,32 @@
 {
  "chain": "YELLOW",
- "started": "2026-12-04 05:12:33",
+ "started": "2026-12-05 12:38:33",
  "errors": [],
- "STORE_FILE_day": "2026-12-04",
+ "STORE_FILE_day": "2026-12-05",
  "STORE_FILE_files": 1,
  "STORE_FILE_mb": 0.1,
- "PRICE_FULL_FILE_day": "2026-12-04",
- "PRICE_FULL_FILE_files": 240,
- "PRICE_FULL_FILE_mb": 326.7,
- "PROMO_FULL_FILE_day": "2026-12-04",
- "PROMO_FULL_FILE_files": 241,
- "PROMO_FULL_FILE_mb": 2523.4,
- "download_seconds": 682,
+ "PRICE_FULL_FILE_day": "2026-12-05",
+ "PRICE_FULL_FILE_files": 235,
+ "PRICE_FULL_FILE_mb": 321.1,
+ "PROMO_FULL_FILE_day": "2026-12-05",
+ "PROMO_FULL_FILE_files": 235,
+ "PROMO_FULL_FILE_mb": 2462.0,
+ "download_seconds": 234,
  "raw_heads": {
-  "STORE_FILE": "<Root><ChainID>7290644700005</ChainID><ChainName>פז קמעונאות ואנרגיה בע\"מ</ChainName><LastUpdateDate>2026-12-04</LastUpdateDate><LastUpdateTime>06:00:00.273</LastUpdateTime><SubChains><SubChain><SubChainID>001</SubChainID><SubChainName>1</SubChainName><Stores><Store><StoreID>100</StoreID><BikoretNo>6</BikoretNo><StoreType>1</StoreType><StoreName>אבו כביר - אלכס סטפי</StoreName><Address>188 הרצל</Address><City>5000</City><ZIPCode>0066555</ZIPCode></Store><Store><StoreID>107</StoreID><BikoretNo>9</BikoretNo><StoreType>1</StoreType><StoreName>נווה צדק - יחיא אבו</StoreName><Address>35 אילת</Address><City>5000</City><ZIPCode>0068103</ZIPCode></Store><Store><StoreID>108</StoreID><BikoretNo>8</BikoretNo><StoreType>1</StoreType><StoreName>הסיירים - רוזי ריזה</StoreName><Address>כביש 4 תל אביב -אשדוד מול מרכז חיזו</Address><City>466</City><ZIPCode>0000000</ZIPCode></Store><Store><StoreID>109</StoreID><BikoretNo>7</BikoretNo><StoreType>1</StoreType><StoreName>טל הגשר -אלכס סטפינס</StoreName><Address>42 יצחק שדה</Address><City>5000</City><ZIPCode>0067212</ZIPCode></Store><Store><StoreID>111</StoreID><BikoretNo>2</BikoretNo><StoreType>1</StoreType><StoreName>זיו און - שולי שון ס</StoreName><Address>דרך הטייסים 126</Address><City>5000</City><ZIPCode>0000000</ZIPCode></Store><Store><StoreID>112</StoreID><BikoretNo>1</BikoretNo><StoreType>1</StoreType><StoreName>הירקון- פאטריק אבו</StoreName><Address>136 דרך נמיר</Address><City>5000</City><ZIPCode>0062507</ZIPCode></Store><Store><StoreID>1",
-  "PRICE_FULL_FILE": "<Root>\r\n  <ChainID>7290644700005</ChainID>\r\n  <SubChainID>001</SubChainID>\r\n  <StoreID>118</StoreID>\r\n  <BikoretNo>9</BikoretNo>\r\n  <Items>\r\n    <Item>\r\n      <PriceUpdateTime>2025-06-19T00:03:01.000</PriceUpdateTime>\r\n      <ItemCode>7290003423909</ItemCode>\r\n      <LastSaleDateTime>2026-12-01T20:43:55.000</LastSaleDateTime>\r\n      <ItemType>1</ItemType>\r\n      <ItemName>הרשי קוקיס קרים 43 ג</ItemName>\r\n      <ManufactureName>Unknown</ManufactureName>\r\n      <ManufactureCountry>Unknown</ManufactureCountry>\r\n      <ManufactureItemDescription>Unknown</ManufactureItemDescription>\r\n      <UnitQty>יחידה</UnitQty>\r\n      <Quantity>43.00</Quantity>\r\n      <UnitOfMeasure>100 גרם</UnitOfMeasure>\r\n      <bIsWeighted>0</bIsWeighted>\r\n      <QtyInPackage/>\r\n      <ItemPrice>8.90</ItemPrice>\r\n      <UnitOfMeasurePrice>20.70</UnitOfMeasurePrice>\r\n      <AllowDiscount>1</AllowDiscount>\r\n      <ItemStatus/>\r\n    </Item>\r\n    <Item>\r\n      <PriceUpdateTime>2025-07-01T00:03:11.000</PriceUpdateTime>\r\n      <ItemCode>7290003444009</ItemCode>\r\n      <LastSaleDateTime>2026-11-26T17:03:52.000</LastSaleDateTime>\r\n      <ItemType>1</ItemType>\r\n      <ItemName>ריזס חמאת בוטנים</ItemName>\r\n      <ManufactureName>Unknown</ManufactureName>\r\n      <ManufactureCountry>Unknown</ManufactureCountry>\r\n      <ManufactureItemDescription>Unknown</ManufactureItemDescription>\r\n      <UnitQty>יחידה</UnitQty>\r\n      <Quantity>42.00</Quantity>\r\n      <UnitOfMeasure>100 גרם</UnitOfMeasure>\r\n      <bIsWeighted>0</bIsWe",
-  "PROMO_FULL_FILE": "<Root>\r\n  <ChainID>7290644700005</ChainID>\r\n  <SubChainID>001</SubChainID>\r\n  <StoreID>235</StoreID>\r\n  <BikoretNo>3</BikoretNo>\r\n  <Promotions>\r\n    <Promotion>\r\n      <PromotionUpdateTime>2026-07-07T00:00:00.000</PromotionUpdateTime>\r\n      <AllowMultipleDiscounts>0</AllowMultipleDiscounts>\r\n      <PromotionID>0000226563</PromotionID>\r\n      <PromotionDescription>מאפה/חטיף+שתיה חם ב-5.94 שוטר 314853</PromotionDescription>\r\n      <PromotionStartDateTime>2022-01-24T00:00:00.000</PromotionStartDateTime>\r\n      <PromotionEndDateTime>2026-12-31T23:59:00.000</PromotionEndDateTime>\r\n      <PromotionStartHour/>\r\n      <PromotionEndHour/>\r\n      <PromotionDays/>\r\n      <RedemptionLimit/>\r\n      <MinNoOfItemOffered>10</MinNoOfItemOffered>\r\n      <ClubID>1=מועדון שוטרים</ClubID>\r\n      <IsGiftItem/>\r\n      <AdditionalIsCoupon>0</AdditionalIsCoupon>\r\n      <AdditionalRestrictions/>\r\n      <Remarks/>\r\n      <Groups>\r\n        <Group>\r\n          <GroupID>1</GroupID>\r\n          <MinPurchaseAmount/>\r\n          <DiscountType/>\r\n          <PromotionItems>\r\n            <PromotionItem>\r\n              <ItemCode>7290003444009</ItemCode>\r\n              <ItemType>1</ItemType>\r\n              <RewardType>10</RewardType>\r\n              <MinQty>1</MinQty>\r\n              <MaxQty/>\r\n              <DiscountRate>33.26</DiscountRate>\r\n              <DiscountedPrice>5.94</DiscountedPrice>\r\n              <DiscountedPricePerMida>5.94</DiscountedPricePerMida>\r\n              <bIsWeighted>0</bIsWeighted>\r\n       "
+  "STORE_FILE": "<Root><ChainID>7290644700005</ChainID><ChainName>פז קמעונאות ואנרגיה בע\"מ</ChainName><LastUpdateDate>2026-12-05</LastUpdateDate><LastUpdateTime>06:00:01.013</LastUpdateTime><SubChains><SubChain><SubChainID>001</SubChainID><SubChainName>1</SubChainName><Stores><Store><StoreID>100</StoreID><BikoretNo>6</BikoretNo><StoreType>1</StoreType><StoreName>אבו כביר - אלכס סטפי</StoreName><Address>188 הרצל</Address><City>5000</City><ZIPCode>0066555</ZIPCode></Store><Store><StoreID>107</StoreID><BikoretNo>9</BikoretNo><StoreType>1</StoreType><StoreName>נווה צדק - יחיא אבו</StoreName><Address>35 אילת</Address><City>5000</City><ZIPCode>0068103</ZIPCode></Store><Store><StoreID>108</StoreID><BikoretNo>8</BikoretNo><StoreType>1</StoreType><StoreName>הסיירים - רוזי ריזה</StoreName><Address>כביש 4 תל אביב -אשדוד מול מרכז חיזו</Address><City>466</City><ZIPCode>0000000</ZIPCode></Store><Store><StoreID>109</StoreID><BikoretNo>7</BikoretNo><StoreType>1</StoreType><StoreName>טל הגשר -אלכס סטפינס</StoreName><Address>42 יצחק שדה</Address><City>5000</City><ZIPCode>0067212</ZIPCode></Store><Store><StoreID>111</StoreID><BikoretNo>2</BikoretNo><StoreType>1</StoreType><StoreName>זיו און - שולי שון ס</StoreName><Address>דרך הטייסים 126</Address><City>5000</City><ZIPCode>0000000</ZIPCode></Store><Store><StoreID>112</StoreID><BikoretNo>1</BikoretNo><StoreType>1</StoreType><StoreName>הירקון- פאטריק אבו</StoreName><Address>136 דרך נמיר</Address><City>5000</City><ZIPCode>0062507</ZIPCode></Store><Store><StoreID>1",
+  "PRICE_FULL_FILE": "<Root>\r\n  <ChainID>7290644700005</ChainID>\r\n  <SubChainID>001</SubChainID>\r\n  <StoreID>543</StoreID>\r\n  <BikoretNo>9</BikoretNo>\r\n  <Items>\r\n    <Item>\r\n      <PriceUpdateTime>2025-06-19T00:03:01.000</PriceUpdateTime>\r\n      <ItemCode>7290003423909</ItemCode>\r\n      <LastSaleDateTime>2026-11-23T17:31:56.000</LastSaleDateTime>\r\n      <ItemType>1</ItemType>\r\n      <ItemName>הרשי קוקיס קרים 43 ג</ItemName>\r\n      <ManufactureName>Unknown</ManufactureName>\r\n      <ManufactureCountry>Unknown</ManufactureCountry>\r\n      <ManufactureItemDescription>Unknown</ManufactureItemDescription>\r\n      <UnitQty>יחידה</UnitQty>\r\n      <Quantity/>\r\n      <UnitOfMeasure>Unknown</UnitOfMeasure>\r\n      <bIsWeighted>0</bIsWeighted>\r\n      <QtyInPackage/>\r\n      <ItemPrice>8.90</ItemPrice>\r\n      <UnitOfMeasurePrice/>\r\n      <AllowDiscount>1</AllowDiscount>\r\n      <ItemStatus/>\r\n    </Item>\r\n    <Item>\r\n      <PriceUpdateTime>2025-07-01T00:03:08.000</PriceUpdateTime>\r\n      <ItemCode>7290003444009</ItemCode>\r\n      <LastSaleDateTime>2026-12-01T15:30:02.000</LastSaleDateTime>\r\n      <ItemType>1</ItemType>\r\n      <ItemName>ריזס חמאת בוטנים</ItemName>\r\n      <ManufactureName>Unknown</ManufactureName>\r\n      <ManufactureCountry>Unknown</ManufactureCountry>\r\n      <ManufactureItemDescription>Unknown</ManufactureItemDescription>\r\n      <UnitQty>יחידה</UnitQty>\r\n      <Quantity/>\r\n      <UnitOfMeasure>Unknown</UnitOfMeasure>\r\n      <bIsWeighted>0</bIsWeighted>\r\n      <QtyInPackage/>\r\n      <ItemPrice>8.90</",
+  "PROMO_FULL_FILE": "<Root>\r\n  <ChainID>7290644700005</ChainID>\r\n  <SubChainID>001</SubChainID>\r\n  <StoreID>369</StoreID>\r\n  <BikoretNo>5</BikoretNo>\r\n  <Promotions>\r\n    <Promotion>\r\n      <PromotionUpdateTime>2026-04-13T00:00:00.000</PromotionUpdateTime>\r\n      <AllowMultipleDiscounts>0</AllowMultipleDiscounts>\r\n      <PromotionID>0000237382</PromotionID>\r\n      <PromotionDescription>קופון מגנום לנוטשים</PromotionDescription>\r\n      <PromotionStartDateTime>2026-04-13T00:00:00.000</PromotionStartDateTime>\r\n      <PromotionEndDateTime>2026-12-31T23:59:00.000</PromotionEndDateTime>\r\n      <PromotionStartHour/>\r\n      <PromotionEndHour/>\r\n      <PromotionDays/>\r\n      <RedemptionLimit/>\r\n      <MinNoOfItemOffered>10</MinNoOfItemOffered>\r\n      <ClubID>0</ClubID>\r\n      <IsGiftItem/>\r\n      <AdditionalIsCoupon>0</AdditionalIsCoupon>\r\n      <AdditionalRestrictions/>\r\n      <Remarks/>\r\n      <Groups>\r\n        <Group>\r\n          <GroupID>1</GroupID>\r\n          <MinPurchaseAmount/>\r\n          <DiscountType>0</DiscountType>\r\n          <PromotionItems/>\r\n        </Group>\r\n        <Group>\r\n          <GroupID>2</GroupID>\r\n          <MinPurchaseAmount/>\r\n          <DiscountType>0</DiscountType>\r\n          <PromotionItems>\r\n            <PromotionItem>\r\n              <ItemCode>7290018755891</ItemCode>\r\n              <ItemType>1</ItemType>\r\n              <RewardType>10</RewardType>\r\n              <MinQty>1</MinQty>\r\n              <MaxQty/>\r\n              <DiscountRate>100.00</DiscountRate>\r\n              <Disco"
  },
- "parse_seconds": 196,
+ "parse_seconds": 158,
  "stores": 242,
- "stores_with_prices": 238,
- "items": 391911,
- "distinct_codes": 5127,
+ "stores_with_prices": 233,
+ "items": 385375,
+ "distinct_codes": 5124,
  "item_types": {
-  "0": 1101,
-  "1": 390810
+  "0": 1097,
+  "1": 384278
  },
- "promos": 5556048,
+ "promos": 5421646,
  "cities": [
   [
    "3000",
@@ -238,65 +238,65 @@
  "item_samples": [
   [
    "7290644700005",
-   "118",
-   "20261204",
+   "543",
+   "20261205",
    "7290003423909",
    "1",
    "הרשי קוקיס קרים 43 ג",
-   "Unknown",
-   "43.00",
-   "100 גרם",
-   "יחידה",
-   "0",
-   8.9,
-   20.7,
-   ""
-  ],
-  [
-   "7290644700005",
-   "118",
-   "20261204",
-   "7290003444009",
-   "1",
-   "ריזס חמאת בוטנים",
-   "Unknown",
-   "42.00",
-   "100 גרם",
-   "יחידה",
-   "0",
-   8.9,
-   21.19,
-   ""
-  ],
-  [
-   "7290644700005",
-   "118",
-   "20261204",
-   "30107014",
-   "1",
-   "נ.ג סלים+פילטר 32יח",
    "Unknown",
    "",
    "Unknown",
    "יחידה",
    "0",
-   10.0,
+   8.9,
    null,
    ""
   ],
   [
    "7290644700005",
-   "118",
-   "20261204",
-   "30112902",
+   "543",
+   "20261205",
+   "7290003444009",
    "1",
-   "נייר גלגול קטן+פילטר",
+   "ריזס חמאת בוטנים",
    "Unknown",
    "",
    "Unknown",
    "יחידה",
    "0",
-   9.0,
+   8.9,
+   null,
+   ""
+  ],
+  [
+   "7290644700005",
+   "543",
+   "20261205",
+   "40084107",
+   "1",
+   "ב.הפתעה קינדר קלאסי",
+   "Unknown",
+   "",
+   "Unknown",
+   "יחידה",
+   "0",
+   10.9,
+   null,
+   ""
+  ],
+  [
+   "7290644700005",
+   "543",
+   "20261205",
+   "42438724",
+   "1",
+   "לבלו בליסטר כחול",
+   "Unknown",
+   "",
+   "Unknown",
+   "יחידה",
+   "0",
+   14.9,
    null,
    ""
   ]
@@ -304,92 +304,92 @@
  "promo_samples": [
   [
    "7290644700005",
-   "235",
-   "20261204",
-   "0000226563",
-   "7290003444009",
-   "מאפה/חטיף+שתיה חם ב-5.94 שוטר 314853",
+   "369",
+   "20261205",
+   "0000237382",
+   "7290018755891",
+   "קופון מגנום לנוטשים",
    "2026-12-31T23:59:00.000",
    "1",
-   5.94,
-   "33.26",
-   "1=מועדון שוטרים"
+   0.0,
+   "100.00",
+   "0"
   ],
   [
    "7290644700005",
-   "235",
-   "20261204",
-   "0000226563",
-   "72909768",
-   "מאפה/חטיף+שתיה חם ב-5.94 שוטר 314853",
+   "369",
+   "20261205",
+   "0000237382",
+   "7290112499042",
+   "קופון מגנום לנוטשים",
    "2026-12-31T23:59:00.000",
    "1",
-   5.94,
-   "33.26",
-   "1=מועדון שוטרים"
+   0.0,
+   "100.00",
+   "0"
   ],
   [
    "7290644700005",
-   "235",
-   "20261204",
-   "0000226563",
-   "72917329",
-   "מאפה/חטיף+שתיה חם ב-5.94 שוטר 314853",
+   "369",
+   "20261205",
+   "0000237382",
+   "7290112499233",
+   "קופון מגנום לנוטשים",
    "2026-12-31T23:59:00.000",
    "1",
-   5.94,
-   "33.26",
-   "1=מועדון שוטרים"
+   0.0,
+   "100.00",
+   "0"
   ],
   [
    "7290644700005",
-   "235",
-   "20261204",
-   "0000226563",
-   "72917367",
-   "מאפה/חטיף+שתיה חם ב-5.94 שוטר 314853",
+   "369",
+   "20261205",
+   "0000237382",
+   "7290112499677",
+   "קופון מגנום לנוטשים",
    "2026-12-31T23:59:00.000",
    "1",
-   5.94,
-   "33.26",
-   "1=מועדון שוטרים"
+   0.0,
+   "100.00",
+   "0"
   ]
  ],
  "store_ids_prices_not_in_stores": 2,
- "active_promo_rows": 5526567,
+ "active_promo_rows": 5415985,
  "promo_clubs": [
   [
    "1=",
-   3380927
+   3346819
   ],
   [
    "(1=מועדון הקפה-YF+|1=Yellow friends)",
-   1042705
+   996033
   ],
   [
    "0",
-   919895
+   899269
   ],
   [
    "1=Yellow friends",
-   141222
+   134311
   ],
   [
    "1=מועדון שוטרים",
-   32124
+   30378
   ],
   [
    "(1=test)&(3=טורינו - כרטיסית קפה)",
-   4249
+   4015
   ],
   [
    "(1=test)&(3=חבר)",
-   2210
+   2090
   ],
   [
    "(1=test)&(3=פז סנדביץ)",
-   1760
+   1664
   ]
  ],
- "sqlite_mb": 635.5
+ "sqlite_mb": 621.4
 }
